@@ -1,6 +1,6 @@
-As an analyst, i want to add a new card self-examination to the main screen so that user can simply find the card and make self-examination
+A new self-examination card should be added to the main screen so that user can simply find the card and make self-examination.
 
-## card placement
+## Card placement
 
 - when waiting for the first self-examination: the card "samovyšetření" is in the section "vyšetři se". This section is located first place on the main screen
 
