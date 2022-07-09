@@ -18,8 +18,8 @@ on the button sheet:
 
    ![image-20220209-181138](https://user-images.githubusercontent.com/101713252/177989381-da6977bb-441f-4cfe-baac-8e2317ac45ac.png)
 
-progress bar and shield logic is described in TODO 
+Progress bar and shield logic is described in TODO 
 
-when user clicks on button “pokračovat“ the system moves to the main screen (with right order of the card “samovyšetření“ and with correctly calculated points)
+When user clicks on button “pokračovat“ the system moves to the main screen (with right order of the card “samovyšetření“ and with correctly calculated points).
 
-when user clicks on “Něco jsem našel / něco jsem našla“ then system opens a screen described in TODO  and stores the data
+When user clicks on “Něco jsem našel / něco jsem našla“ then system opens a screen described in TODO  and stores the data.
