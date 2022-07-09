@@ -5,3 +5,4 @@
 * [LOON-498 Creating page "co dělat když" (with-findings)](https://github.com/Loono-cz/loono-tasks/wiki/LOON-498-Creating-page-%22co-dělat-když%22-(with-findings))
 * [LOON-497 Creating shield, ticks and progress bar logic](https://github.com/Loono-cz/loono-tasks/wiki/LOON-497-Creating-shield,-ticks-and-progress-bar-logic)
 * [LOON-495 Creating new screen with educational video](https://github.com/Loono-cz/loono-tasks/wiki/LOON-495-Creating-new-screen-with-educational-video)
+* [LOON-499 Creating "jak-dopadlo-vyšetření"](https://github.com/Loono-cz/loono-tasks/wiki/LOON-499-Creating-%22jak-dopadlo-vyšetřen%C3%AD%22)
