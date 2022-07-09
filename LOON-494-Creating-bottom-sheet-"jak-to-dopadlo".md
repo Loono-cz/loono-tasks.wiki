@@ -22,4 +22,4 @@ on the button sheet:
 
    When user clicks on button “pokračovat“ the system moves to the main screen (with right order of the card “samovyšetření“ and with    correctly calculated points).
 
-- when user clicks on “Něco jsem našel / něco jsem našla“ then system opens a screen described in TODO  and stores the data.
+- when user clicks on “Něco jsem našel / něco jsem našla“ then system opens a screen described in [LOON-498 Creating page "co dělat když" (with-findings)](https://github.com/Loono-cz/loono-tasks/wiki/LOON-498-Creating-page-%22co-dělat-když%22-(with-findings))  and stores the data.
