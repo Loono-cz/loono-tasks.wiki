@@ -7,3 +7,6 @@
 * [LOON-495 Creating new screen with educational video](https://github.com/Loono-cz/loono-tasks/wiki/LOON-495-Creating-new-screen-with-educational-video)
 * [LOON-499 Creating "jak-dopadlo-vyšetření"](https://github.com/Loono-cz/loono-tasks/wiki/LOON-499-Creating-%22jak-dopadlo-vyšetřen%C3%AD%22)
 * [LOON-394 Push notification](https://github.com/Loono-cz/loono-tasks/wiki/LOON-394-Push-notification)
+
+# Test scenarios:
+* [TEST-SCENARIO: View details of self examination - Male](https://github.com/Loono-cz/loono-tasks/wiki/TEST-SCENARIO:-View-details-of-self-examination---Male)
