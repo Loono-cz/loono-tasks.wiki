@@ -9,4 +9,9 @@
 * [LOON-394 Push notification](https://github.com/Loono-cz/loono-tasks/wiki/LOON-394-Push-notification)
 
 # Test scenarios
+* [Test-Scenario: Blocking the user from logging in when the server is down](https://github.com/Loono-cz/loono-tasks/wiki/Test-Scenario---Blocking-the-user-from-logging-in-when-the-server-is-down)
+* [Test scenario: Check up management (male & female) Order a check up calendar sync delete](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario---Check-up-management-(male-&-female)---Order-a-check-up-calendar-sync-delete)
 * [TEST-SCENARIO: View details of self examination - Male](https://github.com/Loono-cz/loono-tasks/wiki/TEST-SCENARIO:-View-details-of-self-examination---Male)
+* [Test scenario: filling up missing check ups (male & female)](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario---filling-up-missing-check-ups-(male-&-female))
+* [Test scenario: (Female Filled questionnaire) Check ups overview](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario---(Female---Filled-questionnaire)-Check-ups-overview)
+* [Test scenario (Female Filled questionnaire) Check ups overview negative](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario---(Female---Filled-questionnaire)-Check-ups-overview-negative)
