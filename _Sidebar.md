@@ -7,6 +7,17 @@
 * [LOON-495 Creating new screen with educational video](https://github.com/Loono-cz/loono-tasks/wiki/LOON-495-Creating-new-screen-with-educational-video)
 * [LOON-499 Creating "jak-dopadlo-vyšetření"](https://github.com/Loono-cz/loono-tasks/wiki/LOON-499-Creating-%22jak-dopadlo-vyšetřen%C3%AD%22)
 * [LOON-394 Push notification](https://github.com/Loono-cz/loono-tasks/wiki/LOON-394-Push-notification)
+* [LOON-324 Main-screen overview](https://github.com/Loono-cz/loono-tasks/wiki/LOON-324-----Main-screen---overview)
+* [LOON-380 Check-ups filter (based on age and gender)](https://github.com/Loono-cz/loono-tasks/wiki/LOON-380--Check-ups-filter-(based-on-age-and-gender))
+* [LOON-325 Confirmation](https://github.com/Loono-cz/loono-tasks/wiki/LOON-325-Confirmation)
+* [LOON-360 Check-up detail](https://github.com/Loono-cz/loono-tasks/wiki/LOON-360-Check-up-detail)
+* [LOON-285 New check-up](https://github.com/Loono-cz/loono-tasks/wiki/LOON-285-New-check-up)
+* [LOON-399 Gain a new badge](https://github.com/Loono-cz/loono-tasks/wiki/LOON-399-Gain-a-new-badge)
+* [LOON-401 Display badges in the check-up detail](https://github.com/Loono-cz/loono-tasks/wiki/LOON-401-Display-badges-in-the-check--up-detail)
+* [LOON-323 Update of last visit date](https://github.com/Loono-cz/loono-tasks/wiki/LOON-323-Update-of-last-visit-date)
+* [LOON-290 Progress bar](https://github.com/Loono-cz/loono-tasks/wiki/LOON-290-Progress-bar)
+* [LOON-392 Check-up API CRUD operations](https://github.com/Loono-cz/loono-tasks/wiki/LOON-392-----Check-up-API---CRUD-operations)
+* [LOON-289 FAQ](https://github.com/Loono-cz/loono-tasks/wiki/LOON-289-FAQ)
 
 # Test scenarios
 * [Test-Scenario: Blocking the user from logging in when the server is down](https://github.com/Loono-cz/loono-tasks/wiki/Test-Scenario---Blocking-the-user-from-logging-in-when-the-server-is-down)
