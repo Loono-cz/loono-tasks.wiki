@@ -5,13 +5,11 @@
  TODO overit spravne stavy WAITING_FOR_RESULT vs WAITING_FOR_CHECKUP
 
 `select r.account_id 
-from selfexamination_record r join account a on r.account_id = a.id
-where r.status = 'COMPLETED' or r.status = 'WAITING_FOR_RESULT'
-group by r.account_id
-;`
+from selfexamination_record_aud r join account a on r.account_id = a.id
+where r.status = 'COMPLETED' or r.status = 'WAITING_FOR_RESULT' or r.status = 'WAITING_FOR_CHECKUP'
+group by r.account_id`
 
 ### Uživatelé, kteří si něco našli
-(nutno ověřit, zatím obsahuje jen result FINDING, NOT_OK. Nevím, jestli nechybí case, kdy bylo podezření, ale výsledek dopadl OK)
 
 `select a.id, a.sex from selfexamination_record_aud r join account a on r.account_id = a.id`
 `where  r.RESULT = 'FINDING' group by a.id`
