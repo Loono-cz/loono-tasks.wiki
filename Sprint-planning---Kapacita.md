@@ -10,4 +10,4 @@
 |Štěpán D.|32|32|
 
 ## Dovolené/Absence
-
+PN (dovolená) - 29.8. 2022
