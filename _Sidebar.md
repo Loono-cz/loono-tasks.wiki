@@ -56,3 +56,7 @@
 * [Test scenario Logout (straight path)](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario---Logout-(straight-path))
 * [Test scenario: Settings Update profile (photo actions) Negative scenario](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario:-Settings---Update-profile-(photo-actions)---Negative-scenario)
 * [Test scenario: Settings Update profile (photo actions) Positive scenario](https://github.com/Loono-cz/loono-tasks/wiki/Test-scenario:-Settings---Update-profile-(photo-actions)---Positive-scenario)
+
+## Scrum
+
+* [Kapacita/Absence](https://github.com/Loono-cz/loono-tasks/wiki/Sprint-planning---Kapacita)
