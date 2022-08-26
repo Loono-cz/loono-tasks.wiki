@@ -7,7 +7,7 @@
 |Honza B.|8|8|
 |Jana P.|||
 |Petr N.|||
-|Štěpán D.|||
+|Štěpán D.|32|32|
 
 ## Dovolené/Absence
 
