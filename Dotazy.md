@@ -26,8 +26,6 @@ pravidelně se vyšetřující uživatelé ...
 
 ### Seznam uživatelů, kteří si vytvořili alespoň 1 prohlídku (i zrušenou)
 
-note: nebere v úvahu smazané uživatele
-
 `SELECT a.id, a.sex, a.birthdate
 FROM public.examination_record_aud ex join account a on ex.account_id = a.id where ex.first_exam='false' group by a.id order by a.id;`
 
