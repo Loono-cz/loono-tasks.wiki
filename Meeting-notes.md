@@ -14,7 +14,7 @@ Deli, Jana H., Honza B., Katka Š., Jana P.
 * Na kartách prohlídek na úvodnej obrazovke skryjeme progress bary vedľa nadpisu karty, červený puntík a červený puntík s tečkou ostávajú bezo zmeny   
 
 
-### Open points & Notes 
+### Notes & Open points  
 N/A
 
 
