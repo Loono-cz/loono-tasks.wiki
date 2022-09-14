@@ -39,7 +39,7 @@ order by a.id;`
 
 `SELECT  id, sex, birthdate, points FROM public.account`
 
-### Seznam uživatelů, kteří měli alespoň 1 prohlídku v onboardingu označenou jako "více než interval nebo nevím";,
+### Seznam uživatelů, kteří měli alespoň 1 prohlídku v onboardingu označenou jako "více než interval nebo nevím"
 `SELECT a.id, a.sex, a.birthdate FROM public.examination_record_aud ex 
 join account a on ex.account_id = a.id where ex.first_exam='true' and ex.status = 'UNKNOWN' and ex.planned_date IS NULL  
 group by a.id order by a.id;`
