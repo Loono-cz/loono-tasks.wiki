@@ -29,6 +29,17 @@ pravidelně se vyšetřující uživatelé ...
 `SELECT a.id, a.sex, a.birthdate
 FROM public.examination_record_aud ex join account a on ex.account_id = a.id where ex.first_exam='false' group by a.id order by a.id;`
 
+### Seznam nově vytvořených prohlídek 
+
+`SELECT a.id, a.sex, a.birthdate, ex.type, ex.status FROM public.examination_record ex 
+join account a on ex.account_id = a.id where ex.first_exam='false' 
+order by a.id;` 
+
 ### Seznam aktualních uživatelů
 
 `SELECT  id, sex, birthdate, points FROM public.account`
+
+### Seznam uživatelů, kteří měli alespoň 1 prohlídku v onboardingu označenou jako "více než interval nebo nevím";,
+`SELECT a.id, a.sex, a.birthdate FROM public.examination_record_aud ex 
+join account a on ex.account_id = a.id where ex.first_exam='true' and ex.status = 'UNKNOWN' and ex.planned_date IS NULL  
+group by a.id order by a.id;`
