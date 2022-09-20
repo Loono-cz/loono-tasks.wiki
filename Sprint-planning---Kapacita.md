@@ -11,5 +11,5 @@
 |Jakub S.||||||20|
 
 ## Dovolené/Absence
-PN (dovolená) - 29.8. 2022
-JP (dovolená) - 26.9. - 30.9.2022
+* PN (dovolená) - 29.8. 2022
+* JP (dovolená) - 26.9. - 30.9.2022
