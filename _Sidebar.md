@@ -60,3 +60,4 @@
 ## Scrum
 
 * [Kapacita/Absence](https://github.com/Loono-cz/loono-tasks/wiki/Sprint-planning---Kapacita)
+* [Github issues - workflow](https://github.com/Loono-cz/loono-tasks/wiki/Github-issues-workflow)
