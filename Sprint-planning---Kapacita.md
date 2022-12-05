@@ -7,7 +7,7 @@
 |Honza B.|16|
 |Jana P.||
 |Štěpán D.|7MD|
-|Kuba S.||
+|Kuba S.|2MD|
 |Denis U.||
 |Karel Š.||
 |Magdaléna M.||
