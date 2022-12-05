@@ -6,7 +6,7 @@
 | ---: | :---: |
 |Honza B.|16|
 |Jana P.||
-|Štěpán D.||
+|Štěpán D.|7MD|
 |Kuba S.||
 |Denis U.||
 |Karel Š.||
