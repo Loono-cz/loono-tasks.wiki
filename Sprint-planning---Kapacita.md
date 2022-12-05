@@ -13,6 +13,10 @@
 |Magdaléna M.||
 |Adam Š.|35|
 
+UX - 
+FE -
+BE - 56
+
 ## Dovolené/Absence
 * JB - 9.12. 2022, 15.-16.12. 2022
 
