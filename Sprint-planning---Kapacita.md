@@ -10,7 +10,7 @@
 |Kuba S.|16|
 |Denis U.|30|
 |Karel Š.|40|
-|Magdaléna M.||
+|Magdaléna M.|15|
 |Adam Š.|35|
 
 UX(48), FE(), BE(56)
