@@ -16,7 +16,7 @@
 * [LOON-285 New check-up](https://github.com/Loono-cz/loono-tasks/wiki/LOON-285-New-check-up)
 * [LOON-399 Gain a new badge](https://github.com/Loono-cz/loono-tasks/wiki/LOON-399-Gain-a-new-badge)
 * [LOON-401 Display badges in the check-up detail](https://github.com/Loono-cz/loono-tasks/wiki/LOON-401-Display-badges-in-the-check--up-detail)
-* [LOON-400 Remove last badge] (https://github.com/Loono-cz/loono-tasks/wiki/LOON-400-Remove-last-badge)
+* [LOON-400 Remove last badge](https://github.com/Loono-cz/loono-tasks/wiki/LOON-400-Remove-last-badge)
 * [LOON-323 Update of last visit date](https://github.com/Loono-cz/loono-tasks/wiki/LOON-323-Update-of-last-visit-date)
 * [LOON-290 Progress bar](https://github.com/Loono-cz/loono-tasks/wiki/LOON-290-Progress-bar)
 * [LOON-392 Check-up API CRUD operations](https://github.com/Loono-cz/loono-tasks/wiki/LOON-392-----Check-up-API---CRUD-operations)
