@@ -7,9 +7,9 @@
 |Honza B.|16|16|
 |Jana P.|48|24|
 |Štěpán D.|56|32|
-|Kuba S.|16||
+|Kuba S.|16|40|
 |Denis U.|30||
-|Karel Š.|40||
+|Karel Š.|40|24|
 |Magdaléna M.|15||
 |Adam Š.|35|20|
 |Marek Š.|16|16|
