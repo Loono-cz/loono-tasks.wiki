@@ -30,7 +30,7 @@ Které dny jsem dostupný na projektu buď částečně (o) nebo celý den (x).
 |Honza B.|o|o|o|||||||
 |Jana P.|o|o|o|o|x|x|x|x|x|
 |Štěpán D.|x|x|x|x|||||o|
-|Kuba S.||||||||||
+|Kuba S.|x||x|o|||x|x|o|
 |Denis U.||||||||||
 |Karel Š.||||||||||
 |Magdaléna M.||||||||||
