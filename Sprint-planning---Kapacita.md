@@ -33,6 +33,6 @@ Které dny jsem dostupný na projektu buď částečně (o) nebo celý den (x).
 |Kuba S.|x||x|o|||x|x|o|
 |Denis U.||||||||||
 |Karel Š.||||||||||
-|Magdaléna M.||||||||||
+|Magdaléna M.||o|x|o|||x|x||
 |Adam Š.|8|||4|8|||||
 |Marek Š.||||||||||
