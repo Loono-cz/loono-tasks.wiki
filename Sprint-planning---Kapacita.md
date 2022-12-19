@@ -35,4 +35,4 @@ Které dny jsem dostupný na projektu buď částečně (o) nebo celý den (x).
 |Karel Š.||||||||||
 |Magdaléna M.|||x|o|||o|o||
 |Adam Š.|8|||4|8|||||
-|Marek Š.||||||||||
+|Marek Š.|o|o|o|o|o|o||||
