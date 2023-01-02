@@ -11,7 +11,7 @@
 |Karel Š.||
 |Magdaléna M.||
 |Adam Š.|16|
-|Marek Š.||
+|Marek Š.|23|
 
 UX(30), FE(), BE(64)
 
