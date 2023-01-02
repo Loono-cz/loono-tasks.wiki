@@ -10,7 +10,7 @@
 |Kuba S.|16|
 |Karel Š.||
 |Magdaléna M.||
-|Adam Š.||
+|Adam Š.|16|
 |Marek Š.||
 
 UX(30), FE(), BE(64)
