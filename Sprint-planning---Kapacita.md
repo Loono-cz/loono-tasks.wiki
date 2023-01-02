@@ -8,7 +8,7 @@
 |Jana P.|30|
 |Štěpán D.|64|
 |Kuba S.|16|
-|Karel Š.||
+|Karel Š.|16|
 |Magdaléna M.||
 |Adam Š.|16|
 |Marek Š.|23|
