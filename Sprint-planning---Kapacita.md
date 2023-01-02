@@ -4,17 +4,17 @@
 
 ||2.1. - 15.1.|
 | ---: | :---: |
-|Honza B.||
+|Honza B.|16|
 |Jana P.|30|
-|Štěpán D.||
-|Kuba S.||
+|Štěpán D.|64|
+|Kuba S.|16|
 |Denis U.||
 |Karel Š.||
 |Magdaléna M.||
 |Adam Š.||
 |Marek Š.||
 
-UX(30), FE(), BE()
+UX(30), FE(), BE(64)
 
 ## Dovolené/Absence
 
