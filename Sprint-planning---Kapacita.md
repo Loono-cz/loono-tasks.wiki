@@ -13,7 +13,7 @@
 |Adam Š.|16|
 |Marek Š.|23|
 
-UX(24), FE(), BE(64)
+UX(24), FE(48), BE(64)
 
 ## Dovolené/Absence
 Jana P. - 11.1.-13.1.2022 
