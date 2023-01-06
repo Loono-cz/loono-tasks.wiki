@@ -5,7 +5,7 @@
 ||2.1. - 15.1.|
 | ---: | :---: |
 |Honza B.|16|
-|Jana P.|24|
+|Jana P.|20|
 |Štěpán D.|64|
 |Kuba S.|16|
 |Karel Š.|16|
@@ -13,7 +13,7 @@
 |Adam Š.|16|
 |Marek Š.|23|
 
-UX(24), FE(48), BE(64)
+UX(20), FE(48), BE(64)
 
 ## Dovolené/Absence
 Jana P. - 11.1.-13.1.2022 
