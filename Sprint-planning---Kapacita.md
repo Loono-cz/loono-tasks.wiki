@@ -2,16 +2,16 @@
 
 ## Kapacita [h]
 
-||2.1. - 15.1.|
+||16.1. - 29.1.|
 | ---: | :---: |
-|Honza B.|16|
+|Martin C.|16|
 |Jana P.|20|
 |Štěpán D.|64|
-|Kuba S.|16|
-|Karel Š.|16|
-|Magdaléna M.|20|
-|Adam Š.|16|
-|Marek Š.|23|
+|Kuba S.|8|
+|Karel Š.|32|
+|Magdaléna M.|?|
+|Adam Š.|22|
+|Marek Š.|16|
 
 UX(20), FE(48), BE(64)
 
