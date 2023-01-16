@@ -16,7 +16,7 @@
 UX(20), FE(48), BE(64)
 
 ## Dovolené/Absence
-Jana P. - 11.1.-13.1.2022 
+Marek Š. - 26.1.-31.1.2022 
 
 ## Dostupnost
 
