@@ -12,6 +12,7 @@
 |Magdaléna M.|?|
 |Adam Š.|22|
 |Marek Š.|16|
+|Tom F.|16|
 
 UX(32), FE(48), BE(64)
 
