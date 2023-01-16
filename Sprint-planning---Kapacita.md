@@ -9,7 +9,7 @@
 |Štěpán D.|64|
 |Kuba S.|8|
 |Karel Š.|32|
-|Magdaléna M.|?|
+|Magdaléna M.|24|
 |Adam Š.|22|
 |Marek Š.|16|
 |Tom F.|16|
