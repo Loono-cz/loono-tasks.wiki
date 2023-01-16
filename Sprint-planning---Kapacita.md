@@ -5,7 +5,7 @@
 ||16.1. - 29.1.|
 | ---: | :---: |
 |Martin C.|32|
-|Jana P.|32|
+|Jana P.|24|
 |Štěpán D.|64|
 |Kuba S.|8|
 |Karel Š.|32|
@@ -14,7 +14,7 @@
 |Marek Š.|16|
 |Tom F.|16|
 
-UX(32), FE(48), BE(64)
+UX(24), FE(48), BE(64)
 
 ## Dovolené/Absence
 Marek Š. - 26.1.-31.1.2022 
