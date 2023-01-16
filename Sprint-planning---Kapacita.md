@@ -13,7 +13,7 @@
 |Adam Š.|22|
 |Marek Š.|16|
 
-UX(20), FE(48), BE(64)
+UX(32), FE(48), BE(64)
 
 ## Dovolené/Absence
 Marek Š. - 26.1.-31.1.2022 
