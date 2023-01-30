@@ -4,14 +4,14 @@
 
 ||16.1. - 29.1.|
 | ---: | :---: |
-|Martin C.|32|
+|Martin C.|24|
 |Jana P.|24|
 |Štěpán D.|64|
-|Kuba S.|8|
+|Kuba S.|16|
 |Karel Š.|32|
 |Magdaléna M.|24|
-|Adam Š.|22|
-|Marek Š.|16|
+|Adam Š.|16|
+|Marek Š.|8|
 |Tom F.|16|
 
 UX(24), FE(48), BE(64)
