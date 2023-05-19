@@ -1,0 +1,1 @@
+If there is an unconfirmed check-up, two months before end of the period the system cancel this check-up. The user doesn’t gain any points or badge. 
