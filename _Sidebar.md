@@ -23,6 +23,7 @@
 * [LOON-289 FAQ](https://github.com/Loono-cz/loono-tasks/wiki/LOON-289-FAQ)
 * [LOON-492 Adding a new self-examination card to the main screen](https://github.com/Loono-cz/loono-tasks/wiki/LOON-492--Adding-a-new-self-examination-card-to-the-main-screen)
 * [LOON-290 Progress bar](https://github.com/Loono-cz/loono-tasks/wiki/LOON-290--Progress-bar)
+* [LOON 404 Cancellation of unconfirmed check-up](https://github.com/Loono-cz/loono-tasks/wiki/LOON-404-Cancellation-of-unconfirmed-check-up)
 
 # Test scenarios
 * [Test-Scenario: Blocking the user from logging in when the server is down](https://github.com/Loono-cz/loono-tasks/wiki/Test-Scenario---Blocking-the-user-from-logging-in-when-the-server-is-down)
